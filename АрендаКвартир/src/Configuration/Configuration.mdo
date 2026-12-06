@@ -57,6 +57,7 @@
   <roles>Role.ПолныеПрава</roles>
   <roles>Role.СохранениеДанныхВывод</roles>
   <roles>Role.ЧтениеНСИ</roles>
+  <commonModules>CommonModule.ЗагрузкаКосвенныхРасходовJSON</commonModules>
   <commonModules>CommonModule.Пользователи</commonModules>
   <commonModules>CommonModule.РаботаСЦенами</commonModules>
   <functionalOptions>FunctionalOption.ПоказыватьКлиентов</functionalOptions>
@@ -80,6 +81,7 @@
   <reports>Report.ЧистаяПрибыльАренды</reports>
   <dataProcessors>DataProcessor.ЗагрузкаДоговоровАрендыИзExcel</dataProcessors>
   <dataProcessors>DataProcessor.ЗагрузкаКосвенныхРасходовИзJSON</dataProcessors>
+  <dataProcessors>DataProcessor.ЗагрузкаКосвенныхРасходовИзJSONФон</dataProcessors>
   <informationRegisters>InformationRegister.СтоимостьАренды</informationRegisters>
   <accumulationRegisters>AccumulationRegister.ВзаиморасчётыСПокупателями</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.ВзаиморасчётыССобственниками</accumulationRegisters>

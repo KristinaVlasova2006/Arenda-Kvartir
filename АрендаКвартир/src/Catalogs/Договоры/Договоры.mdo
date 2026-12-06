@@ -111,6 +111,7 @@
   <autonumbering>true</autonumbering>
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
+  <quickChoice>true</quickChoice>
   <choiceMode>BothWays</choiceMode>
   <defaultObjectForm>Catalog.Договоры.Form.ФормаЭлемента</defaultObjectForm>
   <attributes uuid="871c571e-1d4a-4426-9616-5c2dfa42ba05">
